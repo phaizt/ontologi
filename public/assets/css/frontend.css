@@ -1,0 +1,46 @@
+.boxed{
+	padding: 10px 15px;
+	background-color: rgba(0, 0, 0, 0.8);
+	display: inline-block;
+	color: #ffffff;
+}
+.fixed-header{
+	position: fixed;
+	z-index: 20;
+	width: 100%;
+}
+.scroll-header{
+	background: rgba(116,116,116, 0.8) !important;
+}
+.mb-top{
+	margin-top: 70px;
+}
+.page-title{
+	padding-bottom: 0;
+}
+.search-container{
+	height: 575px;
+}
+.form-search{
+	margin-top: 150px;
+}
+@media(max-width: 767px){
+	.navbar-brand{
+		margin-bottom: 15px;
+		margin-left: 15px !important;
+	}
+	.navbar-brand h2{
+		margin-top: 15px;
+	}
+	.search-container{
+		height: 400px;
+	}
+	.form-search{
+		margin-top: 75px;
+	}
+}
+@media(max-width: 497px){
+	.page-title h2{
+		font-size: 30px;
+	}
+}

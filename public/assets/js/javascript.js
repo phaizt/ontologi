@@ -1,0 +1,1 @@
+$("#data-table-1").dataTable();
